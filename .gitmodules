@@ -1,0 +1,3 @@
+[submodule "vibe"]
+	path = vibe
+	url = https://github.com/mkocabas/VIBE.git
